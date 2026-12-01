@@ -1,0 +1,19 @@
+{
+  "A": ["apple", "amber"],      "B": ["bear", "bottle"],
+  "C": ["cat", "candle"],       "D": ["dog", "dolphin"],
+  "E": ["elephant", "eagle"],   "F": ["fox", "falcon"],
+  "G": ["giraffe", "goat"],     "H": ["house", "hawk"],
+  "I": ["iguana", "island"],    "J": ["jellyfish", "jaguar"],
+  "K": ["kangaroo", "kettle"],  "L": ["lion", "lantern"],
+  "M": ["mango", "mirror"],     "N": ["newt", "needle"],
+  "O": ["orange", "otter"],     "P": ["penguin", "pepper"],
+  "Q": ["queen", "quail"],      "R": ["rabbit", "raven"],
+  "S": ["snake", "spider"],     "T": ["tiger", "turtle"],
+  "U": ["umbrella", "unicorn"], "V": ["vulture", "violin"],
+  "W": ["walrus", "willow"],    "X": ["xylophone", "xenon"],
+  "Y": ["yak", "yacht"],        "Z": ["zebra", "zinc"],
+  "0": ["zero"], "1": ["one"], "2": ["two"], "3": ["three"], "4": ["four"],
+  "5": ["five"], "6": ["six"], "7": ["seven"], "8": ["eight"], "9": ["nine"],
+  "_": ["window", "carpet", "lamp"],
+  ".": ["dot"], ",": ["comma"], "?": ["riddle"], "!": ["thunder"], "-": ["dash"], ":": ["colon"]
+}

@@ -1,6 +1,5 @@
 # Generative Text Steganography (StealthCom)
 
-![CI](../../actions/workflows/ci.yml/badge.svg)
 
 Hides a secret message inside generated, innocent-looking cover text. A shared codebook maps characters to words; a Markov-chain model writes the surrounding filler. Java Swing GUI + CLI. **No external dependencies.**
 
